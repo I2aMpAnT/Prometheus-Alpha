@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <linearGradient id="helmetGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#4a5568;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#2d3748;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="visorGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#f6ad55;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#ed8936;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+
+  <!-- Helmet base -->
+  <ellipse cx="50" cy="50" rx="40" ry="45" fill="url(#helmetGrad)" />
+
+  <!-- Visor -->
+  <path d="M 20 45 Q 50 35 80 45 Q 80 60 50 65 Q 20 60 20 45" fill="url(#visorGrad)" />
+
+  <!-- Helmet ridge -->
+  <rect x="46" y="10" width="8" height="35" rx="4" fill="#1a202c" />
+
+  <!-- Side vents -->
+  <rect x="12" y="55" width="12" height="3" rx="1" fill="#1a202c" />
+  <rect x="12" y="60" width="10" height="3" rx="1" fill="#1a202c" />
+  <rect x="76" y="55" width="12" height="3" rx="1" fill="#1a202c" />
+  <rect x="78" y="60" width="10" height="3" rx="1" fill="#1a202c" />
+</svg>
